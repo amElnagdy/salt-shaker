@@ -2,9 +2,10 @@
 Contributors: nagdy, ahmedgeek
 Donate link: https://ko-fi.com/nagdy
 Tags: security, salts, salt keys, security keys, authentication keys
-Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 2.1.2
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 2.1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +79,14 @@ add_filter('salt_shaker_salts_file', 'salt_shaker_new_file');`
 
 
 == Changelog ==
+
+= 2.1.3 =
+
+* Tested with WordPress 7.0 through 7.2
+* The settings page now follows the selected admin color scheme, including the new "Modern" default
+* Load admin script dependencies from the build asset file
+* Opted form controls into the new 40px size, ahead of the old size being removed in WordPress 7.1
+* Declared minimum requirements: WordPress 6.6 and PHP 7.4
 
 = 2.1.2 =
 

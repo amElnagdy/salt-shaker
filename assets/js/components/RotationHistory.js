@@ -200,6 +200,8 @@ function RotationHistory() {
             
             <div className="rotation-history-header">
                 <SelectControl
+                    __next40pxDefaultSize
+                    __nextHasNoMarginBottom
                     value={statusFilter}
                     options={[
                         { label: __("All", "salt-shaker"), value: "" },
@@ -207,7 +209,6 @@ function RotationHistory() {
                         { label: __("Failed", "salt-shaker"), value: "failed" },
                     ]}
                     onChange={handleFilterChange}
-                    __nextHasNoMarginBottom
                 />
             </div>
 
@@ -355,6 +356,8 @@ function RotationHistory() {
 
                     <div className="settings-field">
                         <TextControl
+                            __next40pxDefaultSize
+                            __nextHasNoMarginBottom
                             label={__("Keep successful logs (days)", "salt-shaker")}
                             type="number"
                             min="1"
@@ -366,6 +369,8 @@ function RotationHistory() {
 
                     <div className="settings-field">
                         <TextControl
+                            __next40pxDefaultSize
+                            __nextHasNoMarginBottom
                             label={__("Keep failed logs (days)", "salt-shaker")}
                             type="number"
                             min="1"
@@ -377,6 +382,7 @@ function RotationHistory() {
 
                     <div className="settings-field">
                         <ToggleControl
+                            __nextHasNoMarginBottom
                             label={__("Auto cleanup (daily)", "salt-shaker")}
                             checked={autoCleanup}
                             onChange={setAutoCleanup}

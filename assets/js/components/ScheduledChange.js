@@ -114,6 +114,7 @@ function ScheduledChange({isConfigWritable}) {
             <div className="settings-container">
                 <div className="setting-row">
                     <CheckboxControl
+                        __nextHasNoMarginBottom
                         label={__("Enable automatic salt key updates", "salt-shaker")}
                         checked={settings.autoUpdateEnabled}
                         onChange={(checked) =>
@@ -127,6 +128,8 @@ function ScheduledChange({isConfigWritable}) {
                     <>
                         <div className="setting-row">
                             <SelectControl
+                                __next40pxDefaultSize
+                                __nextHasNoMarginBottom
                                 label={__("Update Interval", "salt-shaker")}
                                 value={settings.updateInterval}
                                 options={[
@@ -168,6 +171,8 @@ function ScheduledChange({isConfigWritable}) {
                             <div className="premium-feature-content">
                                 <div className="premium-feature-row">
                                     <SelectControl
+                                        __next40pxDefaultSize
+                                        __nextHasNoMarginBottom
                                         label={__("Day", "salt-shaker")}
                                         value=""
                                         options={[
@@ -179,6 +184,8 @@ function ScheduledChange({isConfigWritable}) {
 
                                 <div className="premium-feature-row">
                                     <SelectControl
+                                        __next40pxDefaultSize
+                                        __nextHasNoMarginBottom
                                         label={__("Time", "salt-shaker")}
                                         value=""
                                         options={[
@@ -192,6 +199,7 @@ function ScheduledChange({isConfigWritable}) {
 
                                 <div className="premium-feature-item">
                                     <CheckboxControl
+                                        __nextHasNoMarginBottom
                                         label={__(
                                             "Remind me to update the keys manually",
                                             "salt-shaker"
@@ -210,6 +218,7 @@ function ScheduledChange({isConfigWritable}) {
 
                                 <div className="premium-feature-item">
                                     <CheckboxControl
+                                        __nextHasNoMarginBottom
                                         label={__(
                                             "Notify me when an automatic update takes place",
                                             "salt-shaker"
