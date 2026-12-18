@@ -1,7 +1,7 @@
- :root {
+body {
     /* Colors */
-    --ss-primary: #2271b1;
-    --ss-primary-hover: #135e96;
+    --ss-primary: var(--wp-admin-theme-color, #2271b1);
+    --ss-primary-hover: var(--wp-admin-theme-color-darker-10, #135e96);
     --ss-premium: #f0b849;
     --ss-text: #1d1c1c;
     --ss-text-secondary: #50575e;

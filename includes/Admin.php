@@ -93,11 +93,13 @@ class Admin {
 
 		wp_enqueue_style( 'wp-components' );
 
+		$asset = require SALT_SHAKER_PLUGIN_DIR . 'assets/build/admin.asset.php';
+
 		wp_register_script(
 			'salt-shaker-admin',
 			SALT_SHAKER_PLUGIN_URL . 'assets/build/admin.js',
-			[ 'wp-element', 'wp-components', 'wp-i18n', 'jquery' ],
-			SALT_SHAKER_VERSION,
+			array_merge( $asset['dependencies'], [ 'jquery' ] ),
+			$asset['version'],
 			true
 		);
 
